@@ -1,0 +1,17 @@
+console.log("Operações Básicas");
+som1 = input("Digite o primeiro número da soma");
+som2 = input("Digite o segundo número da soma");
+sub1 = input("Digite o primeiro número da subtração");
+sub2 = input("Digite o segundo número da subtração");
+mul1 = input("Digite o primeiro número da multiplicação");
+mul2 = input("Digite o segundo número da multiplicação");
+div1 = input("Digite o primeiro número da divisão");
+div2 = input("Digite o segundo número da divisão");
+som = som1 + som2;
+sub = sub1 - sub1;
+mul = mul1 * mul1;
+div = div1 / div1;
+console.log("O valor da soma dos números é:", som);
+console.log("O valor da subtração dos números é:", sub);
+console.log("O valor da multiplicação dos números é:", mul);
+console.log("O valor da divisão dos números é:", div);
